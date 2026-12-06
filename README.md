@@ -22,7 +22,6 @@ Built with [`flutter_inappwebview`](https://pub.dev/packages/flutter_inappwebvie
    ```dart
    const groupId = 'YOUR_GROUP_ID';
    ```
-   See `lib/secrets.example.dart` for the template.
 3. Run:
    ```bash
    flutter run
@@ -44,7 +43,3 @@ getDefaultProguardFile('proguard-android-optimize.txt')
 
 - This is a client-side focus tool, **not a security boundary**. Facebook is still reachable in any browser.
 - Hiding rules depend on Facebook's markup and English UI labels, so they may need updating.
-
-## License
-
-MIT
